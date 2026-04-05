@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon MEV Lantern</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Mempool observatory</p>
+        <h1>Neon MEV Lantern</h1>
+        <p class="lede">
+          A glowing harbor map of mempool arbitrage lanes, trader risk, and AI narration.
+          Track where value is building, where the currents are jagged, and where the fog is thick.
+        </p>
+        <div class="status-row">
+          <span class="pill active">Live lanes: 14</span>
+          <span class="pill">Risk index: 7.8 / 10</span>
+          <span class="pill">Commentary: AI watch</span>
+        </div>
+      </div>
+      <aside class="signal-card">
+        <div class="signal-header">
+          <span class="dot"></span>
+          <span>Harbor signal</span>
+        </div>
+        <p>Route compression detected near the eastern docks. Sandwich risk is elevated. Slippage protection advised.</p>
+        <div class="metric-grid">
+          <div><strong>+3.2%</strong><span>Spread edge</span></div>
+          <div><strong>41 ms</strong><span>Median drift</span></div>
+          <div><strong>12</strong><span>Active searchers</span></div>
+          <div><strong>High</strong><span>Priority zone</span></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="map-wrap">
+      <div class="map-header">
+        <h2>Harbor map</h2>
+        <p>Opportunity beacons pulse across the waterline while the commentary engine flags the tradeoffs.</p>
+      </div>
+      <div class="map" aria-label="Illustrated harbor map of arbitrage routes">
+        <div class="grid"></div>
+        <div class="moon"></div>
+        <div class="dock dock-a"></div>
+        <div class="dock dock-b"></div>
+        <div class="dock dock-c"></div>
+        <div class="lane lane-a"></div>
+        <div class="lane lane-b"></div>
+        <div class="lane lane-c"></div>
+        <div class="beacon beacon-a"></div>
+        <div class="beacon beacon-b"></div>
+        <div class="beacon beacon-c"></div>
+        <div class="ship ship-a"></div>
+        <div class="ship ship-b"></div>
+      </div>
+    </section>
+
+    <section class="panels">
+      <article class="panel">
+        <h3>AI commentary</h3>
+        <p id="commentary">The harbor is loud tonight. Fast lanes are crowded, but one narrow channel remains open if you can keep execution disciplined.</p>
+      </article>
+      <article class="panel warning">
+        <h3>Risk warning</h3>
+        <p>Mempool visibility is incomplete. Reorgs, gas spikes, and competing searchers can erase edge without warning.</p>
+      </article>
+      <article class="panel">
+        <h3>Watchlist</h3>
+        <ul class="watchlist" id="watchlist"></ul>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

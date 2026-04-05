@@ -1,0 +1,9 @@
+﻿{
+  "version": 2,
+  "name": "neon-mev-lantern",
+  "public": true,
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
